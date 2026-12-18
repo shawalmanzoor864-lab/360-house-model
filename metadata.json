@@ -1,0 +1,6 @@
+{
+  "name": "MT Architecture 360",
+  "description": "Visualize Your Home Before You Build — Interactive 30 x 34 ft Double Storey 3D House Design, Cutaway Explorer & Guided Walkthrough.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
